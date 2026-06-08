@@ -1,0 +1,21 @@
+{
+  "rpc": [
+    "https://147-45-143-23.sslip.io/rpc"
+  ],
+  "did": "did:ethr:eip155-778889",
+  "coins": [
+    {
+      "granularity": 18,
+      "symbol": "UST",
+      "name": "Unitsky Token",
+      "denom": "wei"
+    }
+  ],
+  "interface": "evm",
+  "name": "Unitsky String Technologies",
+  "network": "eip155-778889",
+  "custom": {
+    "chainId": 778889,
+    "networkId": 778889
+  }
+}
