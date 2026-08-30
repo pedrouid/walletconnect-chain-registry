@@ -1,5 +1,27 @@
 [
   {
+    "did": "did:btc:bitcoin",
+    "name": "Bitcoin Mainnet",
+    "network": "bitcoin",
+    "interface": "bitcoin",
+    "coins": [
+      {
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "denom": "satoshi",
+        "granularity": 8
+      }
+    ],
+    "rpc": [
+      "http://174.138.31.158:3005",
+      "tcp://174.138.31.158:50001",
+      "ssl://174.138.31.158:50002"
+    ],
+    "custom": {
+      "bip122": "000000000019d6689c085ae165831e93"
+    }
+  },
+  {
     "did": "did:cosmos:cosmos-hub2",
     "name": "Cosmos Hub",
     "network": "cosmos-hub2",
