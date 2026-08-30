@@ -677,12 +677,12 @@
   },
   {
     "did": "did:ethr:eip155-5",
-    "name": "Ethereum Testnet Görli",
+    "name": "Ethereum Testnet G\u00f6rli",
     "network": "eip155-5",
     "interface": "evm",
     "coins": [
       {
-        "name": "Görli Ether",
+        "name": "G\u00f6rli Ether",
         "symbol": "GOR",
         "denom": "wei",
         "granularity": 18
@@ -1005,6 +1005,36 @@
     "custom": {
       "chainId": 977,
       "networkId": 977
+    }
+  },
+  {
+    "did": "did:btc:bitcoin",
+    "name": "Bitcoin Mainnet",
+    "network": "bitcoin",
+    "interface": "bitcoin",
+    "coins": [
+      {
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "denom": "satoshi",
+        "granularity": 8
+      }
+    ],
+    "rpc": [
+      "http://174.138.31.158:3005",
+      "tcp://174.138.31.158:50001",
+      "ssl://174.138.31.158:50002"
+    ],
+    "explorers": [
+      {
+        "name": "blockchainexplorer.me",
+        "url": "https://blockchainexplorer.me/explorer/addresses/btc",
+        "icon": "blockchainexplorer",
+        "standard": "EIP3091"
+      }
+    ],
+    "custom": {
+      "bip122": "000000000019d6689c085ae165831e93"
     }
   },
   {
